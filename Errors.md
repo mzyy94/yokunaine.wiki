@@ -14,6 +14,7 @@ HTTPレスポンスコードによって、APIの成功や失敗情報を通知�
 | 403  | Forbidden             | アクセス違反             |
 | 404  | Not Found             | リクエスト先が存在しない   |
 | 409  | Conflict              | リクエストが衝突          |
+| 429  | Too Many Requests     | リクエストが多すぎる      |
 | 500  | Internal Server Error | なんらかのエラー          |
 
 また、詳細な情報として次のフォーマットのJSONを返します：
