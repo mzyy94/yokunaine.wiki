@@ -12,7 +12,7 @@ title: Getting Started
 
 現行のAPIは、バージョン1として次のエンドポイントにて提供されています。
 
-**https://service.yokunaine.mzyy94.com/api/v1**
+ `https://service.yokunaine.mzyy94.com/api/v1`
 
 このドキュメントで紹介するAPIは、上記エンドポイントからの相対パスによってアクセスできます。
 
