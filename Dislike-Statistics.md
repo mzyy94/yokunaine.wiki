@@ -56,7 +56,8 @@ curl https://service.yokunaine.mzyy94.com/api/v1/statistics/dislike
 ### Error
 ```json
 {
-    "code": 500,
-    "message": "Internal Server Error"
+  "type": "about:blank",
+  "status": 500,
+  "title": "Internal Server Error"
 }
 ```

@@ -43,7 +43,9 @@ curl https://service.yokunaine.mzyy94.com/api/v1/auth?callback=http://localhost:
 ### Error
 ```json
 {
-  "code": 400,
-  "message": "Missing Parameter \"callback\""
+  "type": "about:blank",
+  "status": 400,
+  "title": "Bad Request",
+  "detail": "Missing Parameter \"callback\""
 }
 ```

@@ -45,7 +45,8 @@ curl -X DELETE -H "Authorization: Bearer 123e4567-e89b-12d3-a456-426655440000" h
 ### Error
 ```json
 {
-    "code": 404,
-    "message": "Not Found"
+  "type": "about:blank",
+  "status": 404,
+  "title": "Not Found"
 }
 ```

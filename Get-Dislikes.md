@@ -47,7 +47,9 @@ curl -H "Authorization: Bearer 123e4567-e89b-12d3-a456-426655440000" https://ser
 ### Error
 ```json
 {
-    "code": 403,
-    "message": "Invalid Authorization Token"
+  "type": "about:blank",
+  "status": 403,
+  "title": "Forbidden",
+  "detail": "Invalid Authorization Token"
 }
 ```

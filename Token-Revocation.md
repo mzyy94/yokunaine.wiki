@@ -44,7 +44,9 @@ curl -X DELETE https://service.yokunaine.mzyy94.com/api/v1/auth/token/123e4567-e
 ### Error
 ```json
 {
-    "code": 400,
-    "message": "Already Revoked"
+  "type": "about:blank",
+  "status": 400,
+  "title": "Bad Request",
+  "detail": "Already Revoked"
 }
 ```

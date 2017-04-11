@@ -4,7 +4,7 @@ position: 3
 title: Errors
 ---
 
-HTTPレスポンスコードによって、APIの成功や失敗情報を通知します。
+[RFC 7807](https://tools.ietf.org/html/rfc7807)に従ってAPIの失敗情報を通知します。
 
 | Code | Name                  | 詳細                    |
 |------|-----------------------|------------------------|
@@ -23,7 +23,9 @@ HTTPレスポンスコードによって、APIの成功や失敗情報を通知�
 
 ```json
 {
-  "code": 401,
-  "message": "error message here"
+  "type": "about:blank",
+  "status": 401,
+  "title": "Unauthorized",
+  "detail": "Missing Authorization Header"
 }
 ```

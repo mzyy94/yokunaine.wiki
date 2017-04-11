@@ -45,7 +45,9 @@ curl -X POST -H "Authorization: Bearer 123e4567-e89b-12d3-a456-426655440000" htt
 ### Error
 ```json
 {
-    "code": 409,
-    "message": "Already Disliked"
+  "type": "about:blank",
+  "status": 409,
+  "title": "Conflict",
+  "detail": "Already Disliked"
 }
 ```
